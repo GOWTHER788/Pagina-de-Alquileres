@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS SPACES — Alquiler & Coworking Premium</title>
+
+  <!-- ═══ LIBRERÍAS EXTERNAS ═══ -->
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Animate.css -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+  <!-- AOS - Animate On Scroll -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Syne + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     CURSOR PERSONALIZADO
+════════════════════════════════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ════════════════════════════════════════════
+     LOADER DE PANTALLA
+════════════════════════════════════════════ -->
+<div id="pageLoader">
+  <div class="loader-inner">
+    <div class="loader-logo animate__animated animate__fadeIn">NEXUS</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <div class="loader-text">Cargando espacios premium…</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     NAVBAR STICKY MODERNA
+════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container-fluid px-4">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <span class="brand-icon"><i class="fa-solid fa-building-columns"></i></span>
+      <span class="brand-text">NEXUS<span class="brand-accent">SPACES</span></span>
+    </a>
+
+    <!-- Toggler móvil -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="toggler-icon"><span></span><span></span><span></span></span>
+    </button>
+
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li class="nav-item"><a class="nav-link nav-animated" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link nav-animated" href="#propiedades">Propiedades</a></li>
+        <li class="nav-item"><a class="nav-link nav-animated" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link nav-animated" href="#coworking">Coworking</a></li>
+        <li class="nav-item"><a class="nav-link nav-animated" href="#reservas">Reservas</a></li>
+        <li class="nav-item"><a class="nav-link nav-animated" href="#contacto">Contacto</a></li>
+        <li class="nav-item ms-2">
+          <a href="#reservas" class="btn btn-nav-cta animate__animated animate__pulse animate__infinite">
+            <i class="fa-solid fa-calendar-check me-1"></i> Reservar Ahora
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════════ -->
+<section class="hero-section" id="inicio">
+  <!-- Partículas de fondo -->
+  <div class="hero-particles" id="heroParticles"></div>
+  <!-- Grid overlay decorativo -->
+  <div class="hero-grid-overlay"></div>
+
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-7">
+        <div class="hero-badge animate__animated animate__fadeInDown">
+          <span class="badge-dot"></span> Plataforma Premium de Espacios
+        </div>
+        <h1 class="hero-title animate__animated animate__fadeInLeft animate__delay-1s">
+          Encuentra tu<br>
+          <span class="title-gradient">Espacio Ideal</span><br>
+          en segundos
+        </h1>
+        <p class="hero-subtitle animate__animated animate__fadeInLeft animate__delay-2s">
+          Departamentos, oficinas, coworking, terrenos, salas y equipamiento tecnológico.
+          Todo en una sola plataforma con reservas instantáneas.
+        </p>
+        <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-2s">
+          <a href="#propiedades" class="btn btn-hero-primary">
+            <i class="fa-solid fa-compass me-2"></i>Explorar Espacios
+          </a>
+          <a href="#reservas" class="btn btn-hero-secondary">
+            <i class="fa-regular fa-calendar me-2"></i>Agendar Visita
+          </a>
+        </div>
+        <!-- Stats -->
+        <div class="hero-stats animate__animated animate__fadeInUp animate__delay-2s">
+          <div class="stat-item">
+            <span class="stat-num" data-target="340">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Propiedades</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="1200">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Clientes</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span>
+            <span class="stat-label">Satisfacción</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjetas flotantes Hero -->
+      <div class="col-lg-5 d-none d-lg-block">
+        <div class="hero-cards-stack">
+          <div class="hero-float-card card-1 animate__animated animate__fadeInRight animate__delay-1s">
+            <div class="hfc-icon"><i class="fa-solid fa-city"></i></div>
+            <div>
+              <div class="hfc-title">Departamento Premium</div>
+              <div class="hfc-price">Bs. 2,500 / mes</div>
+            </div>
+            <span class="hfc-badge badge-available">Disponible</span>
+          </div>
+          <div class="hero-float-card card-2 animate__animated animate__fadeInRight animate__delay-2s">
+            <div class="hfc-icon"><i class="fa-solid fa-laptop-house"></i></div>
+            <div>
+              <div class="hfc-title">Oficina Ejecutiva</div>
+              <div class="hfc-price">Bs. 800 / mes</div>
+            </div>
+            <span class="hfc-badge badge-hot">HOT</span>
+          </div>
+          <div class="hero-float-card card-3 animate__animated animate__fadeInRight animate__delay-3s">
+            <div class="hfc-icon"><i class="fa-solid fa-users"></i></div>
+            <div>
+              <div class="hfc-title">Sala de Reuniones</div>
+              <div class="hfc-price">Bs. 120 / hora</div>
+            </div>
+            <span class="hfc-badge badge-new">NUEVO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Desplázate</span>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     CATEGORÍAS RÁPIDAS
+════════════════════════════════════════════ -->
+<section class="categories-section py-5" id="servicios">
+  <div class="container">
+    <div class="section-header text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Nuestros Servicios</div>
+      <h2 class="section-title">Todo tipo de espacios<br><span class="gradient-text">para cada necesidad</span></h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Departamentos -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+        <div class="cat-card" data-category="departamento">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-building"></i></div>
+          <div class="cat-label">Departamentos</div>
+          <div class="cat-count">124 disponibles</div>
+        </div>
+      </div>
+      <!-- Terrenos -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+        <div class="cat-card" data-category="terreno">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-map"></i></div>
+          <div class="cat-label">Terrenos</div>
+          <div class="cat-count">58 disponibles</div>
+        </div>
+      </div>
+      <!-- Oficinas -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+        <div class="cat-card" data-category="oficina">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="cat-label">Oficinas</div>
+          <div class="cat-count">76 disponibles</div>
+        </div>
+      </div>
+      <!-- Coworking -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+        <div class="cat-card" data-category="coworking">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-people-group"></i></div>
+          <div class="cat-label">Coworking</div>
+          <div class="cat-count">32 espacios</div>
+        </div>
+      </div>
+      <!-- Salas -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+        <div class="cat-card" data-category="sala">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-door-open"></i></div>
+          <div class="cat-label">Salas</div>
+          <div class="cat-count">18 disponibles</div>
+        </div>
+      </div>
+      <!-- Equipos Tech -->
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+        <div class="cat-card" data-category="equipo">
+          <div class="cat-icon-wrap"><i class="fa-solid fa-laptop"></i></div>
+          <div class="cat-label">Equipos Tech</div>
+          <div class="cat-count">45 items</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     CARRUSEL PRINCIPAL
+════════════════════════════════════════════ -->
+<section class="carousel-section py-5" id="propiedades">
+  <div class="container-fluid px-0">
+    <div class="section-header text-center mb-5 px-4" data-aos="fade-up">
+      <div class="section-tag">Destacados</div>
+      <h2 class="section-title">Propiedades <span class="gradient-text">Premium</span></h2>
+    </div>
+
+    <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <!-- Indicadores -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1: Departamento -->
+        <div class="carousel-item active">
+          <div class="carousel-slide" style="background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);">
+            <div class="carousel-overlay"></div>
+            <div class="cs-content container">
+              <div class="cs-tag animate__animated animate__fadeInDown"><i class="fa-solid fa-building me-1"></i>Departamento Premium</div>
+              <h2 class="cs-title animate__animated animate__fadeInLeft">Penthouse con Vista Panorámica<br><span>en el Corazón de La Paz</span></h2>
+              <p class="cs-desc animate__animated animate__fadeInLeft">3 habitaciones · 2 baños · 180m² · Estacionamiento incluido · Vista 360°</p>
+              <div class="cs-price animate__animated animate__fadeInLeft">Bs. 4,500 <span>/ mes</span></div>
+              <div class="cs-buttons">
+                <button class="btn btn-carousel-primary" onclick="openPropertyModal('Penthouse La Paz', 4500, 'departamento')">
+                  <i class="fa-solid fa-calendar-check me-2"></i>Reservar
+                </button>
+                <button class="btn btn-carousel-secondary" data-bs-toggle="modal" data-bs-target="#detailModal">
+                  <i class="fa-solid fa-eye me-2"></i>Ver Detalles
+                </button>
+              </div>
+            </div>
+            <!-- Decoraciones -->
+            <div class="cs-deco cs-deco-1"></div>
+            <div class="cs-deco cs-deco-2"></div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Oficina -->
+        <div class="carousel-item">
+          <div class="carousel-slide" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+            <div class="carousel-overlay"></div>
+            <div class="cs-content container">
+              <div class="cs-tag"><i class="fa-solid fa-briefcase me-1"></i>Oficina Ejecutiva</div>
+              <h2 class="cs-title">Suite Corporativa A1<br><span>Torre Empresarial Centro</span></h2>
+              <p class="cs-desc">Piso 12 · 85m² · Sala de reuniones privada · Internet fibra 1Gbps · Recepción</p>
+              <div class="cs-price">Bs. 2,200 <span>/ mes</span></div>
+              <div class="cs-buttons">
+                <button class="btn btn-carousel-primary" onclick="openPropertyModal('Suite Corporativa A1', 2200, 'oficina')">
+                  <i class="fa-solid fa-calendar-check me-2"></i>Reservar
+                </button>
+                <button class="btn btn-carousel-secondary" data-bs-toggle="modal" data-bs-target="#detailModal">
+                  <i class="fa-solid fa-eye me-2"></i>Ver Detalles
+                </button>
+              </div>
+            </div>
+            <div class="cs-deco cs-deco-1"></div>
+            <div class="cs-deco cs-deco-2"></div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Coworking -->
+        <div class="carousel-item">
+          <div class="carousel-slide" style="background: linear-gradient(135deg, #0d1117, #161b22, #21262d);">
+            <div class="carousel-overlay"></div>
+            <div class="cs-content container">
+              <div class="cs-tag"><i class="fa-solid fa-people-group me-1"></i>Espacio Coworking</div>
+              <h2 class="cs-title">Hub Creativo NEXUS<br><span>Espacio Colaborativo Premium</span></h2>
+              <p class="cs-desc">Escritorios flexibles · Cabinas privadas · Sala de eventos · Café incluido · 24/7</p>
+              <div class="cs-price">Bs. 350 <span>/ mes</span></div>
+              <div class="cs-buttons">
+                <button class="btn btn-carousel-primary" onclick="openPropertyModal('Hub Creativo NEXUS', 350, 'coworking')">
+                  <i class="fa-solid fa-calendar-check me-2"></i>Reservar
+                </button>
+                <button class="btn btn-carousel-secondary" data-bs-toggle="modal" data-bs-target="#detailModal">
+                  <i class="fa-solid fa-eye me-2"></i>Ver Detalles
+                </button>
+              </div>
+            </div>
+            <div class="cs-deco cs-deco-1"></div>
+            <div class="cs-deco cs-deco-2"></div>
+          </div>
+        </div>
+
+        <!-- Slide 4: Terreno -->
+        <div class="carousel-item">
+          <div class="carousel-slide" style="background: linear-gradient(135deg, #1c1c1c, #2d2d2d, #3c1f06);">
+            <div class="carousel-overlay"></div>
+            <div class="cs-content container">
+              <div class="cs-tag"><i class="fa-solid fa-map me-1"></i>Terreno Industrial</div>
+              <h2 class="cs-title">Lote Comercial Zona Sur<br><span>Oportunidad de Inversión</span></h2>
+              <p class="cs-desc">2,500m² · Zona comercial · Acceso pavimentado · Servicios completos · Planos aprobados</p>
+              <div class="cs-price">Bs. 1,800 <span>/ mes</span></div>
+              <div class="cs-buttons">
+                <button class="btn btn-carousel-primary" onclick="openPropertyModal('Lote Comercial Zona Sur', 1800, 'terreno')">
+                  <i class="fa-solid fa-calendar-check me-2"></i>Reservar
+                </button>
+                <button class="btn btn-carousel-secondary" data-bs-toggle="modal" data-bs-target="#detailModal">
+                  <i class="fa-solid fa-eye me-2"></i>Ver Detalles
+                </button>
+              </div>
+            </div>
+            <div class="cs-deco cs-deco-1"></div>
+            <div class="cs-deco cs-deco-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <div class="carousel-ctrl-btn"><i class="fa-solid fa-chevron-left"></i></div>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <div class="carousel-ctrl-btn"><i class="fa-solid fa-chevron-right"></i></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     TARJETAS 3D DE PROPIEDADES
+════════════════════════════════════════════ -->
+<section class="properties-section py-5" id="coworking">
+  <div class="container">
+    <div class="section-header text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Catálogo</div>
+      <h2 class="section-title">Espacios <span class="gradient-text">Disponibles Ahora</span></h2>
+      <p class="section-subtitle">Encuentra el espacio perfecto con nuestro catálogo actualizado en tiempo real</p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="filter-bar mb-5" data-aos="fade-up" data-aos-delay="100">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="departamento">Departamentos</button>
+      <button class="filter-btn" data-filter="oficina">Oficinas</button>
+      <button class="filter-btn" data-filter="coworking">Coworking</button>
+      <button class="filter-btn" data-filter="sala">Salas</button>
+      <button class="filter-btn" data-filter="equipo">Equipos</button>
+      <button class="filter-btn" data-filter="terreno">Terrenos</button>
+    </div>
+
+    <!-- Grid de propiedades -->
+    <div class="row g-4" id="propertiesGrid">
+
+      <!-- Card 1: Departamento -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="departamento" data-aos="fade-up" data-aos-delay="100">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+              <i class="fa-solid fa-building fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('Departamento Miraflores 2B', 2500, 'departamento')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-disponible">Disponible</span>
+              <span class="prop-badge badge-destacado">⭐ Destacado</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-building me-1"></i>Departamento</div>
+            <h3 class="prop-title">Departamento Miraflores 2B</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>Miraflores, La Paz</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-bed"></i> 3 hab.</span>
+              <span><i class="fa-solid fa-bath"></i> 2 baños</span>
+              <span><i class="fa-solid fa-ruler-combined"></i> 120m²</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 2,500<span>/mes</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('Departamento Miraflores 2B', 2500, 'departamento')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Oficina -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="oficina" data-aos="fade-up" data-aos-delay="150">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+              <i class="fa-solid fa-briefcase fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('Oficina Ejecutiva Sky Tower', 1800, 'oficina')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-hot">🔥 Hot Deal</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-briefcase me-1"></i>Oficina</div>
+            <h3 class="prop-title">Oficina Ejecutiva Sky Tower</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>Sopocachi, La Paz</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-users"></i> 8 pers.</span>
+              <span><i class="fa-solid fa-wifi"></i> Fibra 1G</span>
+              <span><i class="fa-solid fa-ruler-combined"></i> 65m²</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 1,800<span>/mes</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('Oficina Ejecutiva Sky Tower', 1800, 'oficina')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Coworking -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="coworking" data-aos="fade-up" data-aos-delay="200">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+              <i class="fa-solid fa-people-group fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('Coworking Zone Alpha', 350, 'coworking')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-nuevo">✨ Nuevo</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-people-group me-1"></i>Coworking</div>
+            <h3 class="prop-title">Coworking Zone Alpha</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>San Miguel, La Paz</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-chair"></i> 40 puestos</span>
+              <span><i class="fa-solid fa-coffee"></i> Café</span>
+              <span><i class="fa-solid fa-clock"></i> 24/7</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 350<span>/mes</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('Coworking Zone Alpha', 350, 'coworking')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Sala -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="sala" data-aos="fade-up" data-aos-delay="250">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+              <i class="fa-solid fa-door-open fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('Sala Premium Boardroom', 120, 'sala')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-disponible">Disponible</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-door-open me-1"></i>Sala</div>
+            <h3 class="prop-title">Sala Premium Boardroom</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>Calacoto, La Paz</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-users"></i> 12 pers.</span>
+              <span><i class="fa-solid fa-tv"></i> Smart TV</span>
+              <span><i class="fa-solid fa-microphone"></i> Audio</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 120<span>/hora</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('Sala Premium Boardroom', 120, 'sala')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Equipo -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="equipo" data-aos="fade-up" data-aos-delay="300">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+              <i class="fa-solid fa-laptop fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('MacBook Pro M3 Pro', 150, 'equipo')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-nuevo">Tech</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-laptop me-1"></i>Equipo Tech</div>
+            <h3 class="prop-title">MacBook Pro M3 Pro</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>Entrega en oficina</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-memory"></i> 36GB RAM</span>
+              <span><i class="fa-solid fa-hard-drive"></i> 1TB SSD</span>
+              <span><i class="fa-brands fa-apple"></i> macOS</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 150<span>/día</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('MacBook Pro M3 Pro', 150, 'equipo')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Terreno -->
+      <div class="col-md-6 col-lg-4 property-item" data-category="terreno" data-aos="fade-up" data-aos-delay="350">
+        <div class="prop-card">
+          <div class="prop-card-image">
+            <div class="prop-img-placeholder" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+              <i class="fa-solid fa-map fa-3x"></i>
+            </div>
+            <div class="prop-overlay">
+              <button class="btn btn-prop-view" onclick="openPropertyModal('Terreno Industrial Norte', 1200, 'terreno')">
+                <i class="fa-solid fa-eye me-1"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="prop-badges">
+              <span class="prop-badge badge-disponible">Disponible</span>
+            </div>
+            <div class="prop-favorite"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="prop-card-body">
+            <div class="prop-category"><i class="fa-solid fa-map me-1"></i>Terreno</div>
+            <h3 class="prop-title">Terreno Industrial Norte</h3>
+            <p class="prop-location"><i class="fa-solid fa-location-dot me-1"></i>El Alto, La Paz</p>
+            <div class="prop-features">
+              <span><i class="fa-solid fa-ruler-combined"></i> 1,800m²</span>
+              <span><i class="fa-solid fa-road"></i> Acceso</span>
+              <span><i class="fa-solid fa-plug"></i> Servicios</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">Bs. 1,200<span>/mes</span></div>
+              <button class="btn btn-prop-reserve" onclick="openPropertyModal('Terreno Industrial Norte', 1200, 'terreno')">
+                Reservar <i class="fa-solid fa-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+
+    <!-- Botón cargar más -->
+    <div class="text-center mt-5" data-aos="fade-up">
+      <button class="btn btn-load-more" id="loadMoreBtn">
+        <i class="fa-solid fa-plus me-2"></i>Cargar Más Propiedades
+        <span class="load-count">+18 disponibles</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     SECCIÓN RESERVAS (FORMULARIO PRINCIPAL)
+════════════════════════════════════════════ -->
+<section class="booking-section py-5" id="reservas">
+  <div class="booking-bg-pattern"></div>
+  <div class="container position-relative">
+    <div class="row align-items-start g-5">
+
+      <!-- Info lateral -->
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="booking-info">
+          <div class="section-tag">Sistema de Reservas</div>
+          <h2 class="section-title mb-4">Reserva tu<br><span class="gradient-text">espacio hoy</span></h2>
+          <p class="booking-desc">Completa el formulario y recibe confirmación inmediata. Tu reserva queda registrada en nuestro sistema con correo automático.</p>
+
+          <div class="booking-features">
+            <div class="bf-item">
+              <div class="bf-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div>
+                <div class="bf-title">Confirmación Inmediata</div>
+                <div class="bf-desc">Respuesta en menos de 2 horas</div>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <div class="bf-title">Datos Seguros</div>
+                <div class="bf-desc">Cifrado SSL · Privacidad garantizada</div>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="bf-title">Correo Automático</div>
+                <div class="bf-desc">Recibe resumen en tu bandeja</div>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-icon"><i class="fa-solid fa-rotate"></i></div>
+              <div>
+                <div class="bf-title">Sin Penalidad</div>
+                <div class="bf-desc">Cancela hasta 24h antes gratis</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulario principal -->
+      <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
+        <div class="booking-form-card">
+          <div class="bfc-header">
+            <h3><i class="fa-solid fa-calendar-check me-2"></i>Formulario de Reserva</h3>
+            <p>Todos los campos marcados con * son obligatorios</p>
+          </div>
+
+          <form id="bookingForm" novalidate>
+            <div class="row g-3">
+
+              <!-- Nombre -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <input type="text" class="form-control" id="fieldNombre" name="nombre" placeholder="Tu nombre" required />
+                  <label for="fieldNombre"><i class="fa-solid fa-user me-1"></i>Nombre completo *</label>
+                  <div class="invalid-feedback">Ingresa tu nombre completo</div>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <input type="email" class="form-control" id="fieldEmail" name="email" placeholder="email@ejemplo.com" required />
+                  <label for="fieldEmail"><i class="fa-solid fa-envelope me-1"></i>Correo electrónico *</label>
+                  <div class="invalid-feedback">Ingresa un correo válido</div>
+                </div>
+              </div>
+
+              <!-- Teléfono -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <input type="tel" class="form-control" id="fieldTelefono" name="telefono" placeholder="+591 70000000" required pattern="[0-9+\s\-]{7,15}" />
+                  <label for="fieldTelefono"><i class="fa-solid fa-phone me-1"></i>Teléfono / WhatsApp *</label>
+                  <div class="invalid-feedback">Ingresa un número válido (7-15 dígitos)</div>
+                </div>
+              </div>
+
+              <!-- Propiedad -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <select class="form-select" id="fieldPropiedad" name="propiedad" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <optgroup label="🏢 Departamentos">
+                      <option value="Penthouse La Paz - Bs.4500/mes">Penthouse La Paz - Bs.4,500/mes</option>
+                      <option value="Departamento Miraflores 2B - Bs.2500/mes">Departamento Miraflores 2B - Bs.2,500/mes</option>
+                    </optgroup>
+                    <optgroup label="💼 Oficinas">
+                      <option value="Suite Corporativa A1 - Bs.2200/mes">Suite Corporativa A1 - Bs.2,200/mes</option>
+                      <option value="Oficina Ejecutiva Sky Tower - Bs.1800/mes">Oficina Ejecutiva Sky Tower - Bs.1,800/mes</option>
+                    </optgroup>
+                    <optgroup label="👥 Coworking">
+                      <option value="Hub Creativo NEXUS - Bs.350/mes">Hub Creativo NEXUS - Bs.350/mes</option>
+                      <option value="Coworking Zone Alpha - Bs.350/mes">Coworking Zone Alpha - Bs.350/mes</option>
+                    </optgroup>
+                    <optgroup label="🚪 Salas">
+                      <option value="Sala Premium Boardroom - Bs.120/hora">Sala Premium Boardroom - Bs.120/hora</option>
+                    </optgroup>
+                    <optgroup label="💻 Equipos Tech">
+                      <option value="MacBook Pro M3 Pro - Bs.150/dia">MacBook Pro M3 Pro - Bs.150/día</option>
+                    </optgroup>
+                    <optgroup label="🗺️ Terrenos">
+                      <option value="Lote Comercial Zona Sur - Bs.1800/mes">Lote Comercial Zona Sur - Bs.1,800/mes</option>
+                      <option value="Terreno Industrial Norte - Bs.1200/mes">Terreno Industrial Norte - Bs.1,200/mes</option>
+                    </optgroup>
+                  </select>
+                  <label for="fieldPropiedad"><i class="fa-solid fa-building me-1"></i>Propiedad / Espacio *</label>
+                  <div class="invalid-feedback">Selecciona una propiedad</div>
+                </div>
+              </div>
+
+              <!-- Fecha -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <input type="date" class="form-control" id="fieldFecha" name="fecha" required />
+                  <label for="fieldFecha"><i class="fa-solid fa-calendar me-1"></i>Fecha de visita / inicio *</label>
+                  <div class="invalid-feedback">Selecciona una fecha válida (no pasada)</div>
+                </div>
+              </div>
+
+              <!-- Hora -->
+              <div class="col-md-6">
+                <div class="form-floating form-field-animated">
+                  <select class="form-select" id="fieldHora" name="hora" required>
+                    <option value="" disabled selected>Selecciona horario</option>
+                    <option value="08:00">08:00 AM</option>
+                    <option value="09:00">09:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="15:00">03:00 PM</option>
+                    <option value="16:00">04:00 PM</option>
+                    <option value="17:00">05:00 PM</option>
+                  </select>
+                  <label for="fieldHora"><i class="fa-solid fa-clock me-1"></i>Horario preferido *</label>
+                  <div class="invalid-feedback">Selecciona un horario</div>
+                </div>
+              </div>
+
+              <!-- Mensaje -->
+              <div class="col-12">
+                <div class="form-floating form-field-animated">
+                  <textarea class="form-control" id="fieldMensaje" name="mensaje" placeholder="Cuéntanos más..." style="height: 100px"></textarea>
+                  <label for="fieldMensaje"><i class="fa-solid fa-message me-1"></i>Mensaje adicional (opcional)</label>
+                </div>
+              </div>
+
+              <!-- Upload de documentos -->
+              <div class="col-12">
+                <div class="upload-zone" id="uploadZone">
+                  <input type="file" id="fieldArchivo" name="archivo" class="upload-input" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" multiple />
+                  <div class="upload-content">
+                    <div class="upload-icon-wrap">
+                      <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    </div>
+                    <div class="upload-text">
+                      <strong>Arrastra archivos aquí</strong> o haz clic para seleccionar
+                    </div>
+                    <div class="upload-hint">PDF, DOC, JPG, PNG · Máx. 10MB por archivo</div>
+                  </div>
+                  <div class="upload-preview" id="uploadPreview"></div>
+                </div>
+              </div>
+
+              <!-- Términos -->
+              <div class="col-12">
+                <div class="form-check check-animated">
+                  <input class="form-check-input" type="checkbox" id="fieldTerminos" required />
+                  <label class="form-check-label" for="fieldTerminos">
+                    Acepto los <a href="#" class="link-accent">Términos y Condiciones</a> y la <a href="#" class="link-accent">Política de Privacidad</a> *
+                  </label>
+                  <div class="invalid-feedback">Debes aceptar los términos para continuar</div>
+                </div>
+              </div>
+
+              <!-- Botón Submit -->
+              <div class="col-12">
+                <button type="submit" class="btn btn-submit-main w-100" id="submitBtn">
+                  <span class="btn-submit-text">
+                    <i class="fa-solid fa-paper-plane me-2"></i>Enviar Solicitud de Reserva
+                  </span>
+                  <span class="btn-submit-loading d-none">
+                    <div class="spinner-border spinner-border-sm me-2" role="status"></div>
+                    Procesando reserva…
+                  </span>
+                </button>
+              </div>
+
+            </div><!-- /row -->
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     SECCIÓN COWORKING DETALLE
+════════════════════════════════════════════ -->
+<section class="coworking-detail py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="cw-visual">
+          <div class="cw-main-img">
+            <div class="cw-placeholder">
+              <i class="fa-solid fa-people-group fa-5x"></i>
+              <div class="cw-label-floating">Hub NEXUS</div>
+            </div>
+          </div>
+          <div class="cw-stat-cards">
+            <div class="cw-stat">
+              <i class="fa-solid fa-chair"></i>
+              <span class="cw-stat-num">120</span>
+              <span class="cw-stat-text">Escritorios</span>
+            </div>
+            <div class="cw-stat">
+              <i class="fa-solid fa-wifi"></i>
+              <span class="cw-stat-num">1Gbps</span>
+              <span class="cw-stat-text">Internet</span>
+            </div>
+            <div class="cw-stat">
+              <i class="fa-solid fa-clock"></i>
+              <span class="cw-stat-num">24/7</span>
+              <span class="cw-stat-text">Acceso</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+        <div class="section-tag">Coworking Premium</div>
+        <h2 class="section-title mb-4">El espacio donde las<br><span class="gradient-text">ideas cobran vida</span></h2>
+        <p class="mb-4" style="color: var(--text-muted); line-height: 1.8;">Nuestros espacios de coworking están diseñados para profesionales que buscan productividad, networking y un ambiente inspirador sin los costos de una oficina privada.</p>
+
+        <div class="amenities-grid">
+          <div class="amenity-item"><i class="fa-solid fa-mug-hot"></i><span>Café ilimitado</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-print"></i><span>Impresiones</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-lock"></i><span>Casilleros</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-video"></i><span>Sala de video</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-parking"></i><span>Estacionamiento</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-shower"></i><span>Duchas</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-utensils"></i><span>Comedor</span></div>
+          <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Gym</span></div>
+        </div>
+
+        <a href="#reservas" class="btn btn-hero-primary mt-4">
+          <i class="fa-solid fa-calendar-check me-2"></i>Reservar Escritorio
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     CONTACTO
+════════════════════════════════════════════ -->
+<section class="contact-section py-5" id="contacto">
+  <div class="container">
+    <div class="section-header text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Contacto</div>
+      <h2 class="section-title">¿Tienes <span class="gradient-text">preguntas?</span></h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <h4>Llámanos</h4>
+          <p>+591 2 220-0000</p>
+          <p>+591 70 123-456</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h4>Escríbenos</h4>
+          <p>info@nexusspaces.bo</p>
+          <p>reservas@nexusspaces.bo</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h4>Visítanos</h4>
+          <p>Av. Arce 2631, Piso 8</p>
+          <p>La Paz, Bolivia</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <i class="fa-solid fa-building-columns me-2"></i>NEXUS<span>SPACES</span>
+        </div>
+        <p class="footer-desc">La plataforma inmobiliaria y de coworking más moderna de Bolivia. Conectamos personas con espacios extraordinarios.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5 class="footer-title">Espacios</h5>
+        <ul class="footer-links">
+          <li><a href="#">Departamentos</a></li>
+          <li><a href="#">Oficinas</a></li>
+          <li><a href="#">Coworking</a></li>
+          <li><a href="#">Terrenos</a></li>
+          <li><a href="#">Salas</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5 class="footer-title">Empresa</h5>
+        <ul class="footer-links">
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Carreras</a></li>
+          <li><a href="#">Prensa</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5 class="footer-title">Newsletter</h5>
+        <p class="footer-desc">Recibe las mejores ofertas y nuevas propiedades antes que nadie.</p>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="tu@email.com" class="newsletter-input" />
+          <button class="newsletter-btn"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NEXUS SPACES. Todos los derechos reservados. | Hecho con <i class="fa-solid fa-heart text-danger mx-1"></i> en Bolivia</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     MODALES BOOTSTRAP
+════════════════════════════════════════════ -->
+
+<!-- Modal: Reserva Rápida (se pre-llena al hacer click en tarjetas) -->
+<div class="modal fade" id="quickReserveModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content modal-nexus">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="fa-solid fa-calendar-check me-2"></i>Reserva Rápida</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="quick-reserve-info mb-4" id="qrInfo"></div>
+        <p class="text-center" style="color: var(--text-muted);">Completa el formulario completo para reservar</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <button class="btn btn-hero-primary" data-bs-dismiss="modal" onclick="scrollToBooking()">
+            <i class="fa-solid fa-arrow-down me-2"></i>Ir al Formulario
+          </button>
+          <button class="btn btn-hero-secondary" data-bs-dismiss="modal">
+            Seguir Explorando
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Éxito de Reserva -->
+<div class="modal fade" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-nexus">
+      <div class="modal-body text-center p-5">
+        <div class="success-animation mb-4">
+          <div class="success-circle">
+            <i class="fa-solid fa-check fa-2x"></i>
+          </div>
+        </div>
+        <h3 class="mb-3" style="color: var(--accent-primary);">¡Reserva Enviada!</h3>
+        <p style="color: var(--text-muted);" id="successMessage">Tu solicitud fue registrada exitosamente. Recibirás un correo de confirmación en breve.</p>
+        <div class="mt-4">
+          <button class="btn btn-hero-primary" data-bs-dismiss="modal" onclick="resetForm()">
+            <i class="fa-solid fa-rotate me-2"></i>Nueva Reserva
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Error -->
+<div class="modal fade" id="errorModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-nexus">
+      <div class="modal-body text-center p-5">
+        <div class="error-icon mb-4">
+          <i class="fa-solid fa-triangle-exclamation fa-3x" style="color: #ff6b6b;"></i>
+        </div>
+        <h3 class="mb-3" style="color: #ff6b6b;">Horario Ocupado</h3>
+        <p style="color: var(--text-muted);" id="errorMessage">Este horario ya está reservado. Por favor selecciona otra fecha u hora.</p>
+        <button class="btn btn-hero-secondary mt-3" data-bs-dismiss="modal">Elegir otro horario</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Detalle Propiedad -->
+<div class="modal fade" id="detailModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content modal-nexus">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="fa-solid fa-building me-2"></i>Detalle de Propiedad</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="detail-hero" style="background: linear-gradient(135deg, #667eea, #764ba2); height: 200px; display: flex; align-items: center; justify-content: center;">
+          <i class="fa-solid fa-building fa-5x" style="color: rgba(255,255,255,0.3);"></i>
+        </div>
+        <div class="p-4">
+          <div class="row g-4">
+            <div class="col-md-8">
+              <h3 style="color: var(--text-primary);">Penthouse Premium La Paz</h3>
+              <p style="color: var(--text-muted);">Increíble penthouse con vista panorámica de 360° a la ciudad. Acabados de lujo, cocina integral, terraza privada y estacionamiento cubierto.</p>
+              <div class="prop-features mt-3">
+                <span><i class="fa-solid fa-bed"></i> 3 hab.</span>
+                <span><i class="fa-solid fa-bath"></i> 2 baños</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 180m²</span>
+                <span><i class="fa-solid fa-car"></i> Parking</span>
+                <span><i class="fa-solid fa-snowflake"></i> A/C</span>
+              </div>
+            </div>
+            <div class="col-md-4 text-end">
+              <div class="prop-price fs-3 mb-3">Bs. 4,500<span style="font-size:.5em">/mes</span></div>
+              <button class="btn btn-hero-primary w-100" data-bs-dismiss="modal" onclick="scrollToBooking()">
+                <i class="fa-solid fa-calendar-check me-2"></i>Reservar Ahora
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     TOAST NOTIFICATIONS
+════════════════════════════════════════════ -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 9999;">
+  <div id="notificationToast" class="toast toast-nexus align-items-center border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMessage">
+        <i class="fa-solid fa-circle-check me-2 text-success"></i>Mensaje de notificación
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/59170123456" class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="whatsapp-pulse"></span>
+</a>
+
+<!-- Botón volver arriba -->
+<button class="back-to-top" id="backToTop" title="Volver arriba">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<!-- ════════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
